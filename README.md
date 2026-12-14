@@ -58,4 +58,4 @@ Python · SQL · Tableau · Claude Code · Vercel · Supabase · GitHub · Jira 
 
 ## Reach me
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · <!-- your email here -->
+[LinkedIn](https://www.linkedin.com/in/neldom) · neldom812@gmail.com
